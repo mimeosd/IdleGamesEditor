@@ -1,0 +1,9 @@
+# never commit personal save files
+*.txt
+!requirements*.txt
+out/
+save.json
+*.json.version
+__pycache__/
+*.pyc
+.venv/
